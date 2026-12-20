@@ -107,7 +107,7 @@
     "@statelyai/graph": "2.7.1",
     "semver": "7.8.6",
     "ts-morph": "^28.0.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   },
   "optionalDependencies": {
